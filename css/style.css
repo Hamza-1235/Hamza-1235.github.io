@@ -9774,3 +9774,14 @@ textarea.form-control {
   100% {
     stroke-dasharray: 89, 200;
     stroke-dashoffset: -136px; } }
+
+/* Darker overlay for project cards */
+.ftco-project .project .overlay {
+	background: rgba(0, 0, 0, 0.65);
+	opacity: 1;
+	transition: background 0.3s ease;
+}
+
+.ftco-project .project:hover .overlay {
+	background: rgba(0, 0, 0, 0.8);
+}
